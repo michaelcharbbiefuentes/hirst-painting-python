@@ -1,0 +1,16 @@
+# Application Requirements
+* Python latest version
+	- https://www.python.org/downloads/
+* PyCharm or any IDE (e.g. Visual Code)
+	- https://www.jetbrains.com/pycharm/download/?section=windows
+	- https://code.visualstudio.com/
+
+
+# Colorgram Library
+- You needs to install this library inside PyCharm "colorgram.py".
+
+## Use of this library
+- colorgram.py is a Python library that lets you extract colors from images. Compared to other libraries, the colorgram algorithm’s results are more intense.
+
+## Download
+- https://pypi.org/project/colorgram.py/
